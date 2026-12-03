@@ -1,0 +1,11 @@
+[theme]
+# Tema gelap "intelligence dashboard". Biru-ungu untuk aksi; merah/oranye/hijau
+# HANYA untuk tingkat risiko agar arti warna konsisten.
+base = "dark"
+primaryColor = "#6C8CFF"
+backgroundColor = "#0A0F1E"
+secondaryBackgroundColor = "#121A30"
+textColor = "#E6E9F2"
+
+[client]
+toolbarMode = "viewer"

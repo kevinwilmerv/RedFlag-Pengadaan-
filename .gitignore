@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Hasil olahan kecil (~56 KB) ikut di-commit agar dashboard bisa jalan saat di-deploy
+!data/processed/paket_redflag.parquet
+.streamlit/secrets.toml
